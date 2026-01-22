@@ -1,7 +1,7 @@
 {
   "name": "vrt-mcp",
-  "version": "1.0.0",
-  "description": "Visual Regression Testing MCP Server",
+  "version": "1.2.0",
+  "description": "Visual Regression Testing MCP Server - Compare page screenshots against design references",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
@@ -10,12 +10,34 @@
   "scripts": {
     "build": "tsc",
     "dev": "tsc --watch",
-    "start": "node dist/index.js"
+    "start": "node dist/index.js",
+    "setup": "node scripts/setup.js",
+    "postinstall": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "visual-regression",
+    "testing",
+    "screenshot",
+    "figma",
+    "playwright",
+    "diff",
+    "claude",
+    "ai"
+  ],
+  "author": "Joe Xu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anthropics/vrt-mcp.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.39.0",
     "@modelcontextprotocol/sdk": "^1.0.0",
     "playwright": "^1.40.0",
+    "sharp": "^0.34.5",
     "uuid": "^9.0.0"
   },
   "devDependencies": {
